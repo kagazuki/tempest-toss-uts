@@ -1,7 +1,7 @@
 <?php
 
 return [
-    'name' => env('APP_NAME', 'Cakrawala Student Services'),
+    'name' => env('APP_NAME', 'Tempest Student Services'),
     'env' => env('APP_ENV', 'local'),
     'debug' => (bool) env('APP_DEBUG', true),
     'url' => env('APP_URL', 'http://127.0.0.1:8000'),

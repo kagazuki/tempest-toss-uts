@@ -7,7 +7,7 @@
 			"command": "composer",
 			"args": [
 				"install",
-				"--working-dir=C:\\Users\\AdminLaptop\\OneDrive\\kuliah\\pemograman web s5\\tugas_praktek\\UTS\\toss-portal"
+				"--working-dir=${workspaceFolder}/toss-portal"
 			],
 			"isBackground": false,
 			"problemMatcher": []
