@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Detail Permohonan · Tempest University</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/app.css" rel="stylesheet">
+    <script>
+        (function() {
+            var theme = localStorage.getItem('tempest_theme') || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+            document.documentElement.setAttribute('data-bs-theme', theme);
+        })();
+    </script>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg app-nav">
+    <div class="container-fluid px-4">
+        <a class="brand" href="dashboard.html">
+            <span class="brand-mark">T</span>
+            <span>Tempest <small>LAYANAN MAHASISWA</small></span>
+        </a>
+        <div class="d-flex align-items-center gap-2 ms-auto">
+            <button type="button" class="btn btn-light btn-sm theme-toggle-btn" data-theme-toggle aria-label="Ganti Tema" title="Ganti Tema">
+                <svg class="theme-icon-dark" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            </button>
+            <a href="profile.html" class="d-none d-md-inline-flex align-items-center gap-2 small text-secondary text-decoration-none user-nav-link" title="Pengaturan Profil">
+                <span class="user-nav-avatar">A</span>
+                <span class="user-nav-name">Arya Pertamax</span> · <span class="role-badge user-nav-role" style="font-size: 10px; padding: 2px 7px;">Mahasiswa</span>
+            </a>
+            <a href="index.html" class="btn btn-outline-secondary btn-sm">Keluar</a>
+        </div>
+    </div>
+</nav>
+
+<div class="app-shell">
+    <aside class="sidebar">
+        <p class="side-label">MENU UTAMA</p>
+        <a class="side-link" href="dashboard.html">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            <span>Ringkasan</span>
+        </a>
+        <a class="side-link active" href="applications.html">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            <span>Permohonan Surat</span>
+        </a>
+        <a class="side-link" href="profile.html">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <span>Profil Saya</span>
+        </a>
+        
+        <p class="side-label mt-4">PENGELOLAAN</p>
+        <a class="side-link" href="applications.html?status=waiting">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>Perlu Ditinjau</span>
+        </a>
+
+        <div class="sidebar-note mt-auto">
+            <div class="note-icon">i</div>
+            <strong>Butuh Bantuan?</strong>
+            <p>Hubungi koordinator layanan akademik Fakultas Informatika Tempest University.</p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <!-- Page Header with Live Status Badge -->
+        <section class="page-heading d-flex justify-content-between align-items-start mb-4">
+            <div>
+                <span class="eyebrow" style="color: var(--red-primary);">DETAIL PERMOHONAN · APP-2026-1101-001</span>
+                <h1 class="h3 fw-bold mb-1" style="color: var(--navy);">Surat Pengantar Magang / KP</h1>
+                <p class="text-secondary mb-1">Diajukan pada 03 November 2026, 10:15 WIB</p>
+                <small class="tracking-hint">Status diperbarui otomatis secara real-time</small>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+                <a class="btn btn-sm btn-primary" href="letter-preview.html">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="me-1"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    Unduh PDF
+                </a>
+                <a class="btn btn-sm btn-outline-secondary" href="letter-preview.html" target="_blank">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="me-1"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                    Pratinjau
+                </a>
+                <span id="live-status-badge" class="status-badge status-approved"><span class="badge-dot"></span>Disetujui</span>
+            </div>
+        </section>
+
+        <div class="row g-4">
+            <!-- Left Column: Letter Information & Official PDF Banner -->
+            <div class="col-lg-7">
+                <section class="content-card mb-4">
+                    <div class="section-heading mb-3">
+                        <div>
+                            <h2>Informasi Pengajuan Surat</h2>
+                            <p>Data identitas dan keperluan yang disertakan mahasiswa.</p>
+                        </div>
+                    </div>
+
+                    <div class="detail-line py-2">
+                        <span>Nama Mahasiswa</span>
+                        <strong>Arya Pertamax</strong>
+                    </div>
+                    <div class="detail-line py-2">
+                        <span>Nomor Induk Mahasiswa (NIM)</span>
+                        <strong>1301213045</strong>
+                    </div>
+                    <div class="detail-line py-2">
+                        <span>Program Studi / Fakultas</span>
+                        <strong>S1 Informatika · Fakultas Informatika</strong>
+                    </div>
+                    <div class="detail-line py-2">
+                        <span>Jenis Surat Layanan</span>
+                        <strong>Surat Pengantar Magang / Kerja Praktik (KP)</strong>
+                    </div>
+                    <div class="detail-line py-2">
+                        <span>Bahasa Dokumen</span>
+                        <strong>Bahasa Indonesia</strong>
+                    </div>
+                    <div class="detail-line py-2">
+                        <span>Perusahaan / Instansi Tujuan</span>
+                        <strong>PT Telkom Indonesia (Persero) Tbk</strong>
+                    </div>
+                    <div class="detail-line py-2">
+                        <span>Posisi / Divisi Magang</span>
+                        <strong>Software Engineer Intern - Divisi Digital Service</strong>
+                    </div>
+                    <div class="detail-line py-2">
+                        <span>Periode Pelaksanaan</span>
+                        <strong>01 Desember 2026 s.d. 28 Februari 2027</strong>
+                    </div>
+                    <div class="detail-line py-2 border-0">
+                        <span>Keperluan / Catatan Mahasiswa</span>
+                        <strong class="text-wrap">Pengajuan surat pengantar magang industri untuk pemenuhan kurikulum Kerja Praktik (KP) S1 Informatika.</strong>
+                    </div>
+
+                    <!-- Official Document Approved Banner -->
+                    <div id="official-letter-section" class="official-letter-banner mt-4 p-3 rounded-3 border border-success-subtle d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-3">
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="stat-icon green official-doc-icon" style="width: 44px; height: 44px;">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                            </div>
+                            <div>
+                                <strong class="d-block text-success fw-bold" style="font-size: 14px;">Surat Resmi Telah Diterbitkan</strong>
+                                <small class="text-secondary">Permohonan disetujui & ditandatangani. Berkas PDF resmi ber-QR Code sah siap diunduh.</small>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <a class="btn btn-outline-primary btn-sm" href="letter-preview.html" target="_blank">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="me-1"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                                Pratinjau
+                            </a>
+                            <a class="btn btn-primary btn-sm text-nowrap btn-download-pdf" href="letter-preview.html">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="me-1"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                                Unduh PDF
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Interactive Decision Simulation Box (for Coordinator / Admin Presentation) -->
+                <section id="review-card" class="content-card">
+                    <div class="section-heading mb-3">
+                        <div>
+                            <h2>Tinjau Permohonan (Khusus Koordinator / Admin)</h2>
+                            <p>Pengambilan keputusan dan penerbitan surat resmi secara terverifikasi.</p>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label" for="review-note">Catatan Keputusan</label>
+                        <textarea class="form-control" id="review-note" rows="2" placeholder="Tuliskan catatan untuk mahasiswa...">Dokumen permohonan telah diverifikasi lengkap dan memenuhi prasyarat SKS Kerja Praktik. Surat pengantar telah diterbitkan.</textarea>
+                    </div>
+                    <div class="d-flex gap-2">
+                        <button type="button" class="btn btn-primary" data-decision-btn="approved">
+                            Setujui & Terbitkan Surat
+                        </button>
+                        <button type="button" class="btn btn-outline-danger" data-decision-btn="rejected">
+                            Tolak / Minta Perbaikan
+                        </button>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Right Column: Timeline Tracking -->
+            <div class="col-lg-5">
+                <section class="content-card mb-4">
+                    <div class="section-heading mb-3">
+                        <div>
+                            <h2>Riwayat Pelacakan Status</h2>
+                            <p>Perjalanan tahapan pemrosesan dokumen akademik.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline">
+                        <!-- Step 3: Approved -->
+                        <div class="timeline-item">
+                            <span class="timeline-dot"></span>
+                            <strong>Disetujui & Ditandatangani</strong>
+                            <small>04 Nov 2026, 09:20 WIB · Dr. Ir. Nguyenn, M.T.</small>
+                            <p>Dokumen permohonan telah diverifikasi lengkap dan memenuhi prasyarat SKS Kerja Praktik. Surat pengantar telah diterbitkan.</p>
+                        </div>
+
+                        <!-- Step 2: In Review -->
+                        <div class="timeline-item">
+                            <span class="timeline-dot" style="background: #3b82f6;"></span>
+                            <strong>Verifikasi Berkas Fakultas</strong>
+                            <small>03 Nov 2026, 14:00 WIB · Sistem Layanan Terpadu</small>
+                            <p>Berkas masuk dalam antrean review Koordinator Layanan Kemahasiswaan Fakultas Informatika.</p>
+                        </div>
+
+                        <!-- Step 1: Submitted -->
+                        <div class="timeline-item">
+                            <span class="timeline-dot" style="background: #6b7280;"></span>
+                            <strong>Permohonan Dikirim</strong>
+                            <small>03 Nov 2026, 10:15 WIB · Arya Pertamax</small>
+                            <p>Mahasiswa berhasil mengajukan permohonan surat pengantar magang via portal layanan Tempest University.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Document Security Note -->
+                <section class="content-card" style="background: var(--red-soft); border-color: var(--red-border);">
+                    <div class="d-flex align-items-center gap-2 mb-2">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-danger"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+                        <strong style="color: var(--navy); font-size: 14px;">Validitas & Integritas Dokumen</strong>
+                    </div>
+                    <p class="small text-secondary mb-0" style="line-height: 1.6;">
+                        Setiap surat resmi yang diterbitkan Tempest University dilengkapi segel verifikasi digital ber-QR Code unik yang dapat dipindai untuk membuktikan keaslian dokumen tanpa memerlukan legalisir stempel basah fisik.
+                    </p>
+                </section>
+            </div>
+        </div>
+
+        <footer class="app-footer">
+            Tempest University · Pusat Layanan Mahasiswa Terpadu
+        </footer>
+    </main>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

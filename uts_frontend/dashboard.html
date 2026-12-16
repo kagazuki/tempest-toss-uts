@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ringkasan Layanan · Tempest University</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/app.css" rel="stylesheet">
+    <script>
+        (function() {
+            var theme = localStorage.getItem('tempest_theme') || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+            document.documentElement.setAttribute('data-bs-theme', theme);
+        })();
+    </script>
+</head>
+<body>
+
+<!-- Welcome Splash Screen (Active right after login) -->
+<div id="welcome-splash-screen" class="loading-screen-overlay welcome-splash" style="display: none;" aria-hidden="true">
+    <div class="loading-content">
+        <div class="loading-crest-wrap">
+            <div class="loading-pulse-ring ring-1"></div>
+            <div class="loading-pulse-ring ring-2"></div>
+            <div class="loading-orbit-track">
+                <div class="loading-orbit-dot"></div>
+            </div>
+            <div class="loading-crest-brand">
+                <span class="crest-letter">T</span>
+            </div>
+        </div>
+        <div class="loading-typography">
+            <small class="text-danger-subtle fw-bold d-block mb-1" style="letter-spacing: .12em;">AUTENTIKASI BERHASIL</small>
+            <h2 class="loading-brand-title mb-1">Selamat Datang, <span class="user-nav-name">Arya Pertamax</span></h2>
+            <p class="loading-status-text">Membuka Portal Layanan Mahasiswa...</p>
+        </div>
+        <div class="loading-progress-container">
+            <div class="loading-progress-bar finish"></div>
+        </div>
+        <small class="loading-security-badge">
+            <span class="security-dot"></span> Sesi Resmi Aktif · Tempest University
+        </small>
+    </div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg app-nav">
+    <div class="container-fluid px-4">
+        <a class="brand" href="dashboard.html">
+            <span class="brand-mark">T</span>
+            <span>Tempest <small>LAYANAN MAHASISWA</small></span>
+        </a>
+        <div class="d-flex align-items-center gap-2 ms-auto">
+            <button type="button" class="btn btn-light btn-sm theme-toggle-btn" data-theme-toggle aria-label="Ganti Tema" title="Ganti Tema">
+                <svg class="theme-icon-dark" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            </button>
+            <div class="dropdown">
+                <button class="btn btn-light btn-sm notification-button" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Notifikasi">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+                    <span class="notification-count">1</span>
+                </button>
+                <div class="dropdown-menu dropdown-menu-end notification-menu p-2">
+                    <div class="d-flex justify-content-between align-items-center px-2 py-1">
+                        <strong>Notifikasi</strong>
+                        <span class="badge bg-danger-subtle text-danger">1 Baru</span>
+                    </div>
+                    <div class="notification-item mt-1">
+                        <span class="notification-dot"></span>
+                        <span>
+                            <strong>Pembaruan APP-2026-1101-001</strong>
+                            <small class="d-block text-secondary">Surat Pengantar Magang · Disetujui</small>
+                            <small class="text-secondary">Dokumen PDF resmi ber-QR Code siap diunduh.</small>
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <a href="profile.html" class="d-none d-md-inline-flex align-items-center gap-2 small text-secondary text-decoration-none user-nav-link" title="Pengaturan Profil">
+                <span class="user-nav-avatar">A</span>
+                <span class="user-nav-name">Arya Pertamax</span> · <span class="role-badge user-nav-role" style="font-size: 10px; padding: 2px 7px;">Mahasiswa</span>
+            </a>
+            <a href="index.html" class="btn btn-outline-secondary btn-sm">Keluar</a>
+        </div>
+    </div>
+</nav>
+
+<!-- App Shell -->
+<div class="app-shell">
+    <aside class="sidebar">
+        <p class="side-label">MENU UTAMA</p>
+        <a class="side-link active" href="dashboard.html">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            <span>Ringkasan</span>
+        </a>
+        <a class="side-link" href="applications.html">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            <span>Permohonan Surat</span>
+        </a>
+        <a class="side-link" href="profile.html">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <span>Profil Saya</span>
+        </a>
+        
+        <p class="side-label mt-4">PENGELOLAAN</p>
+        <a class="side-link" href="applications.html?status=waiting">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>Perlu Ditinjau</span>
+        </a>
+
+        <div class="sidebar-note mt-auto">
+            <div class="note-icon">i</div>
+            <strong>Butuh Bantuan?</strong>
+            <p>Hubungi koordinator layanan akademik Fakultas Informatika Tempest University.</p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <!-- Welcome Banner -->
+        <section class="welcome-row d-flex justify-content-between align-items-center mb-4">
+            <div>
+                <span class="eyebrow" style="color: var(--red-primary);">PORTAL LAYANAN AKADEMIK</span>
+                <h1 class="h3 fw-bold mb-1" style="color: var(--navy);">Halo, <span class="user-nav-name">Arya</span> <span class="wave">✦</span></h1>
+                <p class="text-secondary mb-0">Pantau proses pengajuan surat akademikmu secara real-time dan unduh berkas resmi.</p>
+            </div>
+            <div>
+                <a href="application-create.html" class="btn btn-primary">
+                    + Ajukan Surat Baru
+                </a>
+            </div>
+        </section>
+
+        <!-- Stats Grid -->
+        <section class="stats-grid mb-4">
+            <article class="stat-card">
+                <div class="stat-top">
+                    <span>Total Pengajuan</span>
+                    <span class="stat-icon rose">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                    </span>
+                </div>
+                <strong>3</strong>
+                <small>Permohonan terdaftar di sistem</small>
+            </article>
+            <article class="stat-card">
+                <div class="stat-top">
+                    <span>Menunggu Review</span>
+                    <span class="stat-icon amber">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </span>
+                </div>
+                <strong style="color: #b47c22;">1</strong>
+                <small>Sedang dalam antrean fakultas</small>
+            </article>
+            <article class="stat-card">
+                <div class="stat-top">
+                    <span>Telah Disetujui</span>
+                    <span class="stat-icon green">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                    </span>
+                </div>
+                <strong style="color: #27835a;">2</strong>
+                <small>Surat resmi siap diunduh (PDF)</small>
+            </article>
+        </section>
+
+        <!-- Service Letter Cards (8 Layanan Persuratan) -->
+        <section class="content-card mb-4">
+            <div class="section-heading">
+                <div>
+                    <h2>Katalog Layanan Surat Akademik</h2>
+                    <p>Pilih jenis surat akademik yang ingin diajukan ke dekanat fakultas.</p>
+                </div>
+                <div class="service-search-wrap">
+                    <input class="form-control form-control-sm" type="search" placeholder="Cari layanan surat..." data-service-search>
+                    <span class="service-count">8 / 8</span>
+                </div>
+            </div>
+
+            <div class="service-grid">
+                <!-- 1. Magang -->
+                <a class="service-card" href="application-create.html?type=internship" data-service-card data-search="magang kerja praktik kp industri">
+                    <div class="service-header-row">
+                        <div class="service-icon-box">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                        </div>
+                        <span class="service-tag">Kerja Praktik</span>
+                    </div>
+                    <strong>Surat Pengantar Magang / KP</strong>
+                    <small>Permohonan resmi pelaksanaan magang industri dan Kerja Praktik ke instansi/perusahaan.</small>
+                    <span class="service-arrow">
+                        Ajukan Layanan
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </span>
+                </a>
+                <!-- 2. Keterangan Aktif -->
+                <a class="service-card" href="application-create.html?type=active" data-service-card data-search="aktif kuliah keterangan status mahasiswa">
+                    <div class="service-header-row">
+                        <div class="service-icon-box">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                        </div>
+                        <span class="service-tag">Keterangan</span>
+                    </div>
+                    <strong>Surat Keterangan Aktif Kuliah</strong>
+                    <small>Keterangan resmi status aktif mahasiswa untuk tunjangan orang tua, BPJS, atau visa.</small>
+                    <span class="service-arrow">
+                        Ajukan Layanan
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </span>
+                </a>
+                <!-- 3. Penelitian / TA -->
+                <a class="service-card" href="application-create.html?type=research" data-service-card data-search="penelitian skripsi tugas akhir ta survei riset">
+                    <div class="service-header-row">
+                        <div class="service-icon-box">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18h8"/><path d="M3 22h18"/><path d="m14 22-.5-4.5"/><path d="M9 14a5 5 0 0 1 5-5V7a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v2a5 5 0 0 1 3 5Z"/></svg>
+                        </div>
+                        <span class="service-tag">Tugas Akhir</span>
+                    </div>
+                    <strong>Surat Pengantar Penelitian / TA</strong>
+                    <small>Izin pengambilan data, survei lapangan, dan observasi untuk Tugas Akhir / Skripsi.</small>
+                    <span class="service-arrow">
+                        Ajukan Layanan
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </span>
+                </a>
+                <!-- 4. Beasiswa -->
+                <a class="service-card" href="application-create.html?type=scholarship" data-service-card data-search="beasiswa rekomendasi bantuan dana prestasi">
+                    <div class="service-header-row">
+                        <div class="service-icon-box">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                        </div>
+                        <span class="service-tag">Rekomendasi</span>
+                    </div>
+                    <strong>Surat Rekomendasi Beasiswa</strong>
+                    <small>Rekomendasi akademik dari dekanat fakultas untuk pendaftaran beasiswa internal/eksternal.</small>
+                    <span class="service-arrow">
+                        Ajukan Layanan
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </span>
+                </a>
+                <!-- 5. Pengantar Kuliah -->
+                <a class="service-card" href="application-create.html?type=course" data-service-card data-search="kuliah pengantar kunjungan studi praktikum">
+                    <div class="service-header-row">
+                        <div class="service-icon-box">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/><path d="M6 6h10"/><path d="M6 10h10"/></svg>
+                        </div>
+                        <span class="service-tag">Perkuliahan</span>
+                    </div>
+                    <strong>Surat Pengantar Perkuliahan</strong>
+                    <small>Surat pengantar kegiatan mata kuliah, studi ekskursi, atau praktikum lapangan.</small>
+                    <span class="service-arrow">
+                        Ajukan Layanan
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </span>
+                </a>
+                <!-- 6. Dispensasi -->
+                <a class="service-card" href="application-create.html?type=dispensation" data-service-card data-search="dispensasi izin kehadiran lomba tanding sakit">
+                    <div class="service-header-row">
+                        <div class="service-icon-box">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                        </div>
+                        <span class="service-tag">Dispensasi</span>
+                    </div>
+                    <strong>Surat Dispensasi Akademik</strong>
+                    <small>Permohonan dispensasi presensi kuliah karena penugasan resmi universitas atau lomba.</small>
+                    <span class="service-arrow">
+                        Ajukan Layanan
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </span>
+                </a>
+                <!-- 7. Berkelakuan Baik -->
+                <a class="service-card" href="application-create.html?type=good_conduct" data-service-card data-search="berkelakuan baik kode etik sanksi pernyataan">
+                    <div class="service-header-row">
+                        <div class="service-icon-box">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+                        </div>
+                        <span class="service-tag">Pernyataan</span>
+                    </div>
+                    <strong>Surat Keterangan Berkelakuan Baik</strong>
+                    <small>Pernyataan resmi mahasiswa tidak sedang dalam sanksi akademik atau pelanggaran tata tertib.</small>
+                    <span class="service-arrow">
+                        Ajukan Layanan
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </span>
+                </a>
+                <!-- 8. Kompetisi -->
+                <a class="service-card" href="application-create.html?type=competition" data-service-card data-search="kompetisi lomba delegasi olimpiade hackathon tanding">
+                    <div class="service-header-row">
+                        <div class="service-icon-box">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+                        </div>
+                        <span class="service-tag">Delegasi</span>
+                    </div>
+                    <strong>Surat Tugas Delegasi Kompetisi</strong>
+                    <small>Surat penugasan resmi mewakili universitas dalam perlombaan tingkat regional/nasional.</small>
+                    <span class="service-arrow">
+                        Ajukan Layanan
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </span>
+                </a>
+            </div>
+            <p class="service-search-empty text-center text-muted py-4 mb-0" hidden>
+                Tidak ada layanan surat yang cocok dengan pencarian.
+            </p>
+        </section>
+
+        <!-- Recent Applications Table -->
+        <section class="content-card">
+            <div class="section-heading">
+                <div>
+                    <h2>Permohonan Surat Terbaru</h2>
+                    <p>Daftar pengajuan terkini beserta status verifikasi langsung.</p>
+                </div>
+                <a href="applications.html" class="text-link">Lihat Semua Permohonan →</a>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table app-table mb-0 align-middle">
+                    <thead>
+                        <tr>
+                            <th>Nomor Registrasi</th>
+                            <th>Jenis Layanan Surat</th>
+                            <th>Tanggal Diajukan</th>
+                            <th>Status Pelacakan</th>
+                            <th class="text-end">Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="fw-semibold">APP-2026-1101-001</td>
+                            <td>Surat Pengantar Magang / KP (PT Telkom Indonesia)</td>
+                            <td>03 November 2026</td>
+                            <td><span class="status-badge status-approved"><span class="badge-dot"></span>Disetujui</span></td>
+                            <td class="text-end">
+                                <a class="btn btn-sm btn-primary" href="application-detail.html">Buka & Unduh PDF</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="fw-semibold">APP-2026-1106-002</td>
+                            <td>Surat Keterangan Aktif Kuliah (Beasiswa Unggulan)</td>
+                            <td>06 November 2026</td>
+                            <td><span class="status-badge status-waiting"><span class="badge-dot"></span>Menunggu Review</span></td>
+                            <td class="text-end">
+                                <a class="btn btn-sm btn-outline-secondary" href="application-detail.html">Lihat Detail</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="fw-semibold">APP-2026-1107-003</td>
+                            <td>Surat Pengantar Penelitian / TA (Direktorat STI)</td>
+                            <td>07 November 2026</td>
+                            <td><span class="status-badge status-approved"><span class="badge-dot"></span>Disetujui</span></td>
+                            <td class="text-end">
+                                <a class="btn btn-sm btn-primary" href="application-detail.html">Buka & Unduh PDF</a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <footer class="app-footer">
+            Tempest University · Pusat Layanan Mahasiswa Terpadu
+        </footer>
+    </main>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

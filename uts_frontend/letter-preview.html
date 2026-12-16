@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Surat Pengantar Resmi · Tempest University</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: #525659;
+            margin: 0;
+            padding: 20px 0;
+            font-family: "Times New Roman", Times, Georgia, serif;
+            color: #111;
+        }
+
+        /* Top Action Bar (Hidden when printing) */
+        .pdf-action-bar {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: #090d16;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+            color: white;
+            padding: 12px 24px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+            font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+        }
+
+        /* A4 Page Layout */
+        .paper-sheet {
+            background: #ffffff;
+            width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 22mm 24mm;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+            box-sizing: border-box;
+            position: relative;
+        }
+
+        /* Kop Surat */
+        .kop-table {
+            width: 100%;
+            border-bottom: 3px solid #111;
+            padding-bottom: 12px;
+            margin-bottom: 3px;
+        }
+        .kop-subline {
+            border-bottom: 1px solid #111;
+            margin-bottom: 22px;
+        }
+        .kop-logo {
+            width: 72px;
+            height: 72px;
+            background: #b91c1c;
+            border-radius: 18px 18px 18px 4px;
+            color: #ffffff;
+            font-family: Georgia, serif;
+            font-size: 44px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 14px rgba(185, 28, 28, 0.4);
+        }
+        .kop-text {
+            text-align: center;
+            padding-right: 70px;
+        }
+        .kop-text h2 {
+            font-size: 19pt;
+            font-weight: bold;
+            letter-spacing: .08em;
+            margin: 0 0 4px;
+            color: #b91c1c;
+            text-transform: uppercase;
+        }
+        .kop-text h3 {
+            font-size: 13pt;
+            font-weight: bold;
+            margin: 0 0 4px;
+            color: #111;
+            letter-spacing: .05em;
+        }
+        .kop-text p {
+            font-size: 9.5pt;
+            margin: 0;
+            color: #333;
+            line-height: 1.4;
+        }
+
+        /* Surat Metadata */
+        .meta-table {
+            width: 100%;
+            margin-bottom: 18px;
+            font-size: 11pt;
+        }
+        .meta-table td {
+            vertical-align: top;
+            padding: 2px 0;
+        }
+
+        /* Body Typography */
+        p.surat-text {
+            font-size: 11pt;
+            line-height: 1.65;
+            text-align: justify;
+            margin: 14px 0;
+            text-indent: 32px;
+        }
+        p.surat-text.no-indent {
+            text-indent: 0;
+        }
+
+        /* Student Identity Table */
+        .identity-table {
+            width: 90%;
+            margin: 12px auto 18px;
+            border-collapse: collapse;
+            font-size: 10.5pt;
+        }
+        .identity-table td {
+            padding: 5px 8px;
+            vertical-align: top;
+        }
+        .identity-table td:first-child {
+            width: 28%;
+            font-weight: bold;
+        }
+        .identity-table td:nth-child(2) {
+            width: 3%;
+        }
+
+        /* Signatures & Seal */
+        .sign-table {
+            width: 100%;
+            margin-top: 28px;
+        }
+        .sign-table td {
+            vertical-align: top;
+        }
+        .qr-box {
+            border: 1px dashed #b91c1c;
+            background: #fff8f8;
+            padding: 10px;
+            width: 170px;
+            text-align: center;
+            border-radius: 6px;
+        }
+        .qr-svg {
+            width: 90px;
+            height: 90px;
+            margin-bottom: 5px;
+        }
+        .qr-caption {
+            font-size: 7pt;
+            color: #666;
+            line-height: 1.3;
+            font-family: system-ui, sans-serif;
+        }
+
+        .sign-box {
+            text-align: right;
+            padding-right: 15px;
+            font-size: 11pt;
+        }
+        .sign-space {
+            height: 60px;
+        }
+        .sign-name {
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        /* Print Media Style */
+        @media print {
+            body {
+                background: #ffffff;
+                padding: 0;
+            }
+            .pdf-action-bar {
+                display: none !important;
+            }
+            .paper-sheet {
+                box-shadow: none;
+                margin: 0;
+                width: 100%;
+                min-height: auto;
+                padding: 15mm 20mm;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Interactive Top Bar -->
+<header class="pdf-action-bar">
+    <div class="d-flex align-items-center gap-3">
+        <a href="application-detail.html" class="btn btn-sm btn-outline-light">
+            ← Kembali ke Detail Permohonan
+        </a>
+        <span class="small opacity-75">Dokumen Resmi: APP-2026-1101-001 (Surat Pengantar Magang)</span>
+    </div>
+    <div class="d-flex align-items-center gap-2">
+        <button type="button" class="btn btn-sm btn-light fw-bold d-inline-flex align-items-center gap-1" onclick="window.print()">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect width="12" height="8" x="6" y="14"/></svg>
+            Cetak / Simpan PDF
+        </button>
+    </div>
+</header>
+
+<!-- Printable A4 Paper Sheet -->
+<main class="paper-sheet">
+    <!-- Kop Surat Resmi Tempest University -->
+    <table class="kop-table">
+        <tr>
+            <td style="width: 85px; vertical-align: middle;">
+                <div class="kop-logo">T</div>
+            </td>
+            <td class="kop-text">
+                <h2>TEMPEST UNIVERSITY</h2>
+                <h3>FAKULTAS INFORMATIKA</h3>
+                <p>
+                    Gedung Graha Rektorat & Dekanat, Kampus Utama, Jl. Pendidikan No. 1<br>
+                    Telepon: (021) 7890-1234 | Email: akademik@tempest.ac.id | Laman: https://tempest.ac.id
+                </p>
+            </td>
+        </tr>
+    </table>
+    <div class="kop-subline"></div>
+
+    <!-- Metadata Surat -->
+    <table class="meta-table">
+        <tr>
+            <td style="width: 15%;">Nomor</td>
+            <td style="width: 3%;">:</td>
+            <td style="width: 52%;"><strong>042/TU-IF/DEK/XI/2026</strong></td>
+            <td style="width: 30%; text-align: right;">Jakarta, 04 November 2026</td>
+        </tr>
+        <tr>
+            <td>Lampiran</td>
+            <td>:</td>
+            <td>1 (Satu) Berkas Proposal</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Perihal</td>
+            <td>:</td>
+            <td><strong>Permohonan Izin Magang / Kerja Praktik (KP)</strong></td>
+            <td></td>
+        </tr>
+    </table>
+
+    <!-- Penerima Surat -->
+    <div style="margin: 18px 0; font-size: 11pt; line-height: 1.5;">
+        Kepada Yth.<br>
+        <strong>Pimpinan / Human Capital Department</strong><br>
+        <strong>PT Telkom Indonesia (Persero) Tbk</strong><br>
+        Divisi Digital Service<br>
+        Di Tempat
+    </div>
+
+    <!-- Isi Surat -->
+    <p class="surat-text">
+        Dengan hormat, sehubungan dengan kurikulum akademik Program Studi Sarjana (S1) Informatika Fakultas Informatika Tempest University, setiap mahasiswa diwajibkan untuk menempuh program Kerja Praktik / Magang Industri sebagai syarat kelulusan dan penerapan kompetensi keilmuan secara langsung di dunia industri.
+    </p>
+
+    <p class="surat-text">
+        Bersama ini kami mengajukan permohonan agar mahasiswa kami di bawah ini dapat diberikan kesempatan dan izin untuk melaksanakan program Kerja Praktik di instansi/perusahaan yang Bapak/Ibu pimpin:
+    </p>
+
+    <!-- Tabel Identitas Mahasiswa -->
+    <table class="identity-table">
+        <tr>
+            <td>Nama Lengkap</td>
+            <td>:</td>
+            <td><strong>Arya Pertamax</strong></td>
+        </tr>
+        <tr>
+            <td>Nomor Induk Mahasiswa (NIM)</td>
+            <td>:</td>
+            <td>1301213045</td>
+        </tr>
+        <tr>
+            <td>Program Studi / Jenjang</td>
+            <td>:</td>
+            <td>S1 Informatika (Sarjana)</td>
+        </tr>
+        <tr>
+            <td>Fakultas</td>
+            <td>:</td>
+            <td>Fakultas Informatika</td>
+        </tr>
+        <tr>
+            <td>Semester / Status</td>
+            <td>:</td>
+            <td>Semester VII (Tujuh) / Mahasiswa Aktif</td>
+        </tr>
+        <tr>
+            <td>Posisi Pengajuan</td>
+            <td>:</td>
+            <td>Software Engineer Intern - Divisi Digital Service</td>
+        </tr>
+        <tr>
+            <td>Waktu Pelaksanaan</td>
+            <td>:</td>
+            <td><strong>01 Desember 2026 s.d. 28 Februari 2027</strong> (3 Bulan)</td>
+        </tr>
+    </table>
+
+    <p class="surat-text">
+        Demikian surat permohonan ini kami sampaikan. Besar harapan kami permohonan ini dapat diterima dan terjalin kerja sama yang baik antara Tempest University dan PT Telkom Indonesia (Persero) Tbk. Atas perhatian, kerja sama, dan kesempatan yang diberikan, kami ucapkan terima kasih.
+    </p>
+
+    <!-- Tanda Tangan & Segel QR Verification -->
+    <table class="sign-table">
+        <tr>
+            <!-- Kolom Kiri: Segel Verifikasi Digital QR Code -->
+            <td style="width: 45%;">
+                <div class="qr-box">
+                    <svg class="qr-svg" viewBox="0 0 100 100">
+                        <rect width="100" height="100" fill="#ffffff"/>
+                        <!-- QR Pattern -->
+                        <rect x="10" y="10" width="25" height="25" fill="#b91c1c"/>
+                        <rect x="15" y="15" width="15" height="15" fill="#ffffff"/>
+                        <rect x="18" y="18" width="9" height="9" fill="#b91c1c"/>
+
+                        <rect x="65" y="10" width="25" height="25" fill="#b91c1c"/>
+                        <rect x="70" y="15" width="15" height="15" fill="#ffffff"/>
+                        <rect x="73" y="18" width="9" height="9" fill="#b91c1c"/>
+
+                        <rect x="10" y="65" width="25" height="25" fill="#b91c1c"/>
+                        <rect x="15" y="70" width="15" height="15" fill="#ffffff"/>
+                        <rect x="18" y="73" width="9" height="9" fill="#b91c1c"/>
+
+                        <rect x="42" y="15" width="8" height="8" fill="#b91c1c"/>
+                        <rect x="42" y="32" width="12" height="6" fill="#b91c1c"/>
+                        <rect x="65" y="45" width="8" height="8" fill="#b91c1c"/>
+                        <rect x="45" y="65" width="10" height="10" fill="#b91c1c"/>
+                        <rect x="65" y="70" width="15" height="8" fill="#b91c1c"/>
+                        <rect x="75" y="85" width="10" height="5" fill="#b91c1c"/>
+                    </svg>
+                    <div class="qr-caption">
+                        <strong>DOKUMEN SAH DIGITAL</strong><br>
+                        Reg ID: APP-2026-1101-001<br>
+                        Integritas Surat Terverifikasi<br>
+                        Tempest University
+                    </div>
+                </div>
+            </td>
+
+            <!-- Kolom Kanan: Tanda Tangan Koordinator -->
+            <td style="width: 55%;" class="sign-box">
+                <div>Dekan Fakultas Informatika,</div>
+                <div style="font-size: 10pt; color: #444;">Koordinator Layanan Kemahasiswaan & Akademik</div>
+                
+                <!-- Digital Signature Stamp Simulation -->
+                <div class="sign-space" style="position: relative; display: flex; justify-content: flex-end; align-items: center;">
+                    <div style="border: 2px solid #b91c1c; border-radius: 8px; padding: 4px 10px; color: #b91c1c; font-size: 9pt; font-family: sans-serif; font-weight: bold; transform: rotate(-5deg); opacity: 0.85;">
+                        SIGNED & VERIFIED<br>
+                        <span style="font-size: 7.5pt; font-weight: normal;">TEMPEST UNIVERSITY</span>
+                    </div>
+                </div>
+
+                <div class="sign-name">Dr. Ir. Nguyenn, M.T.</div>
+                <div style="font-size: 9.5pt; color: #333;">NIP. 198504122010121002</div>
+            </td>
+        </tr>
+    </table>
+</main>
+
+</body>
+</html>
+

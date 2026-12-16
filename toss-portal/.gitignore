@@ -1,0 +1,12 @@
+/vendor
+/node_modules
+/.env
+/bootstrap/cache/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+
+# Laravel needs these empty folders; uploaded letters stay local
+/storage/app/*
+!.gitkeep

@@ -1,0 +1,26 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Install Laravel dependencies",
+			"type": "shell",
+			"command": "composer",
+			"args": [
+				"install",
+				"--working-dir=C:\\Users\\AdminLaptop\\OneDrive\\kuliah\\pemograman web s5\\tugas_praktek\\UTS\\toss-portal"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Inspect PHP configuration",
+			"type": "shell",
+			"command": "php",
+			"args": [
+				"--ini"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
