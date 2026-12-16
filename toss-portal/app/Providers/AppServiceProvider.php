@@ -14,7 +14,10 @@ class AppServiceProvider extends ServiceProvider
 
     public function boot(): void
     {
-        if (isset($_SERVER['HTTP_X_FORWARDED_PROTO']) && $_SERVER['HTTP_X_FORWARDED_PROTO'] === 'https') {
+        $host = request()->getHost();
+        // shortcut: a hostname (not an IP or localhost) means a public https tunnel; use TrustProxies if served on a real http domain
+        $viaTunnel = $host !== 'localhost' && ! filter_var($host, FILTER_VALIDATE_IP);
+        if ($viaTunnel || (isset($_SERVER['HTTP_X_FORWARDED_PROTO']) && $_SERVER['HTTP_X_FORWARDED_PROTO'] === 'https')) {
             URL::forceScheme('https');
         }
 
