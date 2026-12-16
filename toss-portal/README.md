@@ -23,9 +23,13 @@ Migrasi Laravel membuat tabel. Jangan impor `..\toss_schema.sql` sekaligus menja
 
 Seeder menyediakan akun demo berikut (semua memakai kata sandi `password`):
 
-- `mahasiswa@example.test` — mahasiswa
-- `koordinator@example.test` — koordinator
-- `admin@example.test` — administrator
+| Peran | Email | ID SSO (NIM/NIP) |
+|---|---|---|
+| Mahasiswa | `aryapertamax@student.tempest.ac.id` | `1301213045` |
+| Koordinator | `nguyenn@tempest.ac.id` | `198703152015041001` |
+| Administrator | `admin.layanan@tempest.ac.id` | `199201102019031002` |
+
+Masuk bisa lewat email + kata sandi, atau lewat **Masuk dengan SSO Tempest** memakai ID SSO + kata sandi, atau memilih akun tersimpan.
 
 Ganti kata sandi demo dan konfigurasi debug sebelum penggunaan selain pengembangan lokal.
 
